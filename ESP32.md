@@ -11,3 +11,4 @@
 | 39 | Red | Step |
 | 40 | White | Enable |
 | 41 | Yellow | Direction |
+| GND | Black | GND |
