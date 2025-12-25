@@ -7,6 +7,7 @@
 ## Pins
 
 | Pin | Color | Note |
+|-----|-------|------|
 | 39 | Red | Step |
 | 40 | White | Enable |
 | 41 | Yellow | Direction |
