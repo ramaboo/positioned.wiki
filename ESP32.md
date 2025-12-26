@@ -8,6 +8,10 @@
 
 | Pin | Function | Color | Note |
 |-----|----------|-------|------|
+| 3V3 | 3.3V Bus | Red ||
+| GPIO7 | Encoder Button | Grey ||
+| GPIO 15 | Encoder CLK | Purple ||
+| GPIO 16 | Encoder DT | Brown || 
 | GPIO42 | | Red | Stepper Pulse |
 | GPIO40 | | White | Stepper Enable |
 | GPIO41 | | Yellow | Stepper Direction |
