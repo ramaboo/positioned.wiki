@@ -9,16 +9,17 @@
 | Pin | Function | Color | Note |
 |-----|----------|-------|------|
 | 3V3 | 3.3V Bus | Red ||
-| GPIO07 | Encoder Button | Grey ||
-| GPIO09 |||||
-||||||
-||||||
-| GPIO 15 | Encoder CLK | Purple ||
-| GPIO 16 | Encoder DT | Brown ||
-
-
- 
-| GPIO42 | | Red | Stepper Pulse |
-| GPIO40 | | White | Stepper Enable |
-| GPIO41 | | Yellow | Stepper Direction |
-| GND | | Black | GND |
+| 5V0 | 5V Bus | Red ||
+| GPIO7 | Encoder Button | Grey ||
+| GPIO9 | Button Backward | Blue |||
+| GPIO10 | Button Forward | Green |||
+| GPIO11 | Button Start Stop | Yellow |||
+| GPIO15 | Encoder CLK | Purple ||
+| GPIO16 | Encoder DT | Brown ||
+| GPIO35 | Switch Forward | Yellow ||
+| GPIO37 | Switch Backward | Green ||
+| GPIO38 | LED Builtin ||| 
+| GPIO40 | LV3  | Blue | Stepper Enable (White) |
+| GPIO41 | LV2 | Green | Stepper Direction (Yellow) |
+| GPIO42 | LV1| Yellow | Stepper Pulse (Red) |
+| GND | Ground| Black ||
