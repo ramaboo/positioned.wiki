@@ -6,9 +6,9 @@
 
 ## Pins
 
-| Pin | Color | Note |
-|-----|-------|------|
-| 42 | Red | Step |
-| 40 | White | Enable |
-| 41 | Yellow | Direction |
-| GND | Black | GND |
+| Pin | Function | Color | Note |
+|-----|----------|-------|------|
+| GPIO42 | | Red | Stepper Pulse |
+| GPIO40 | | White | Stepper Enable |
+| GPIO41 | | Yellow | Stepper Direction |
+| GND | | Black | GND |
